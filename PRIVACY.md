@@ -27,8 +27,8 @@ depending on your phone's settings.
 
 You can use the app without an account. If you sign in with Google:
 
-- **Your name, email address and Google profile picture** are shown in the app, and a WalkTracker
-  account is created in Google Firebase Authentication for the leaderboards.
+- **Your name, email address and Google profile picture** are shown in the app. No separate
+  WalkTracker account is created.
 - **Drive backup:** your walks, deletions and settings are saved to your own Google Drive, in a
   hidden folder that only WalkTracker can open. Nobody else, including the developer, can see it.
 
@@ -40,8 +40,13 @@ You can use the app without an account. If you sign in with Google:
   which removes this week's row.
 - **Friends boards:** if you join one, your full name and this week's distance are shown to the
   people who joined with the same code.
-- Leaderboard data is stored in Google Firebase (Cloud Firestore). Rows of past weeks are
-  deleted automatically about two weeks later.
+- Leaderboard data is stored on Cloudflare (Workers and D1), together with your Google account's
+  ID so that only you can change your rows. To prove it's you, the app sends the server the sign-in
+  token Google gave it, and the server checks it with Google. Cloudflare's
+  [privacy policy](https://www.cloudflare.com/privacypolicy/) applies to that. Rows of past weeks
+  are deleted automatically about two weeks later.
+- Before 29 November 2026 the leaderboards were stored in Google Firebase (Cloud Firestore and
+  Firebase Authentication). That data is no longer used and will be deleted.
 
 ## Crash reports
 
@@ -57,8 +62,8 @@ The map of a walk is drawn with Google Maps, which loads map images from Google.
 
 ## Deleting your data
 
-- **Delete my data** on the Profile page deletes your Drive backup, your rows on every leaderboard
-  and your WalkTracker account, then signs you out.
+- **Delete my data** on the Profile page deletes your Drive backup and your rows on every
+  leaderboard, then signs you out.
 - Walks on your phone stay until you delete them in History or uninstall the app.
 - Crash reports are kept by Firebase Crashlytics for 90 days.
 
