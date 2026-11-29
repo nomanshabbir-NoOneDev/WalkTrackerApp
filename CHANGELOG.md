@@ -1,3 +1,7 @@
+## v2.74 (2026-11-29)
+
+- Fixed a crash when opening a walk
+
 ## v2.71 (2026-11-29)
 
 - Updated privacy policy: the leaderboards are now kept on Cloudflare
