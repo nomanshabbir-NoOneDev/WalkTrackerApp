@@ -1,3 +1,9 @@
+## v2.63 (2026-11-29)
+
+- Less made-up climb on flat walks
+- A new Google profile picture now shows within a day, without signing in again
+- Home tells you when a new version is out; tap the card to download it
+
 ## v2.56 (2026-11-29)
 
 - The app now asks you to agree to the privacy policy before you start
