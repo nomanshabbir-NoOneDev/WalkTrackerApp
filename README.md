@@ -76,6 +76,11 @@ When you sign in:
   your routes. You can turn the public board off in the app.
 - **Friends boards** show your full name and this week's distance to the people who joined
   with the same code.
+- If the app crashes, a crash report (no walks, location, name or email) goes to Firebase
+  Crashlytics, after you agree to the privacy policy.
+- **Delete my data** on the Profile page removes your Drive backup, leaderboard rows and account.
+
+The full [privacy policy](PRIVACY.md) explains what is stored where, and how to delete it.
 
 ## Permissions
 

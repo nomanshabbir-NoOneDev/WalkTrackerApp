@@ -1,0 +1,73 @@
+# WalkTracker privacy policy
+
+Last updated: 29 November 2026
+
+WalkTracker is a free Android app for recording walks. This policy explains what the app
+collects, where it goes, and how to delete it. The app has no ads, doesn't sell or share your
+data, and doesn't track how you use it.
+
+## On your phone
+
+When you record a walk, the app saves its time, distance, steps, pace, calories, climb, and the
+route with the time, speed and altitude at each point. It also saves your weight, daily goal
+and settings. All of this stays on your phone.
+
+Your phone's own backup (Android backup to your Google account) may include this data,
+depending on your phone's settings.
+
+## Permissions
+
+- **Location:** used only while you record a walk, to draw the route and measure distance.
+- **Physical activity:** counts your steps during a walk.
+- **Notifications:** shows the walk in progress and a weekly summary.
+- **Health Connect (optional, write only):** if you turn it on, your walks, steps, distance and
+  calories are saved to Health Connect on your phone. The app doesn't read anything from it.
+
+## Signing in with Google (optional)
+
+You can use the app without an account. If you sign in with Google:
+
+- **Your name, email address and Google profile picture** are shown in the app, and a WalkTracker
+  account is created in Google Firebase Authentication for the leaderboards.
+- **Drive backup:** your walks, deletions and settings are saved to your own Google Drive, in a
+  hidden folder that only WalkTracker can open. Nobody else, including the developer, can see it.
+
+## Leaderboards (signed-in users)
+
+- **Public board:** shows your first name and last initial (for example "Alex M."), your Google
+  picture, and this week's distance, number of walks and walking time, to everyone signed in to
+  WalkTracker. It never shows your routes or where you walked. You can turn it off in the app,
+  which removes this week's row.
+- **Friends boards:** if you join one, your full name and this week's distance are shown to the
+  people who joined with the same code.
+- Leaderboard data is stored in Google Firebase (Cloud Firestore). Rows of past weeks are
+  deleted automatically about two weeks later.
+
+## Crash reports
+
+If the app crashes, it sends a crash report to Google Firebase Crashlytics: what went wrong in
+the code, your phone model, Android version, app version, and a random ID for this install. It
+also counts app sessions to work out how often the app crashes. Crash reports don't include your
+walks, routes, location, name or email address. They're sent only after you agree to this policy.
+
+## Maps
+
+The map of a walk is drawn with Google Maps, which loads map images from Google. Google's
+[privacy policy](https://policies.google.com/privacy) applies to that.
+
+## Deleting your data
+
+- **Delete my data** on the Profile page deletes your Drive backup, your rows on every leaderboard
+  and your WalkTracker account, then signs you out.
+- Walks on your phone stay until you delete them in History or uninstall the app.
+- Crash reports are kept by Firebase Crashlytics for 90 days.
+
+## Children
+
+WalkTracker isn't meant for children under 13.
+
+## Changes and contact
+
+If this policy changes, the new version will be posted here with a new date, and the app will
+ask you to agree again. Questions? Open an issue on this repository's
+[Issues](https://github.com/nomanshabbir-NoOneDev/WalkTrackerApp/issues) page.
