@@ -66,6 +66,14 @@ The map of a walk is drawn with Google Maps, which loads map images from Google.
 
 WalkTracker isn't meant for children under 13.
 
+## Update check
+
+About twice a day the app asks GitHub, where WalkTracker is published, for the newest version
+number, so Home can tell you when an update is out. Nothing about you or your walks is sent; like
+any website, GitHub sees your IP address. GitHub's
+[privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)
+applies to that.
+
 ## Changes and contact
 
 If this policy changes, the new version will be posted here with a new date, and the app will

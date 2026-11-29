@@ -18,7 +18,8 @@ page, and [CHANGELOG.md](CHANGELOG.md) lists what changed in each version.
 2. If Android asks, allow your browser or file manager to install unknown apps.
 3. Tap **Install**.
 
-To update, install a newer APK over the old one. Your walks stay where they are.
+When a new version is out, Home shows an **Update available** card; tap it to download the new APK,
+then install it over the old one. Your walks stay where they are.
 
 Needs Android 8.0 or newer.
 
