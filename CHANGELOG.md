@@ -1,3 +1,10 @@
+## v2.71 (2026-11-29)
+
+- Updated privacy policy: the leaderboards are now kept on Cloudflare
+- Sharing a friends board sends just the code, ready to paste into Join
+- A friends board code from before the move no longer stops the leaderboard loading
+- The leaderboards moved to a new free server, so this week's boards start fresh; rejoin friends with a new code
+
 ## v2.63 (2026-11-29)
 
 - Less made-up climb on flat walks
