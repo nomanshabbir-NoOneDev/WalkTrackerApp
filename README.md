@@ -6,14 +6,15 @@ Google Drive and race friends on weekly leaderboards. There are no ads and no su
 
 ## Download
 
-**[Download the latest WalkTracker.apk](https://github.com/nomanshabbir-NoOneDev/WalkTrackerApp/releases/latest/download/WalkTracker.apk)**
+**[Download the latest version](https://github.com/nomanshabbir-NoOneDev/WalkTrackerApp/releases/latest)**
+and tap `WalkTracker-v2.N.apk` under **Assets**.
 
-All versions are on the [Releases](https://github.com/nomanshabbir-NoOneDev/WalkTrackerApp/releases)
-page, and [CHANGELOG.md](CHANGELOG.md) lists what changed in each build.
+Older versions are on the [Releases](https://github.com/nomanshabbir-NoOneDev/WalkTrackerApp/releases)
+page, and [CHANGELOG.md](CHANGELOG.md) lists what changed in each version.
 
 ### Installing
 
-1. Open the downloaded `WalkTracker.apk` on your phone.
+1. Open the downloaded APK on your phone.
 2. If Android asks, allow your browser or file manager to install unknown apps.
 3. Tap **Install**.
 
