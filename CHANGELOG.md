@@ -1,3 +1,8 @@
+## v2.79 (2026-11-30)
+
+- The leaderboard now has a Today / This week / This month / All time picker for both Everyone and Friends, and pulling down always fetches the latest board
+- The app now spots walks on the same route: see your best and progress there, and race your best with a ghost dot and spoken updates
+
 ## v2.74 (2026-11-29)
 
 - Fixed a crash when opening a walk
