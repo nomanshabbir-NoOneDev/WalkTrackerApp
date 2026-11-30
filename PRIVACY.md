@@ -1,6 +1,6 @@
 # WalkTracker privacy policy
 
-Last updated: 29 November 2026
+Last updated: 30 November 2026
 
 WalkTracker is a free Android app for recording walks. This policy explains what the app
 collects, where it goes, and how to delete it. The app has no ads, doesn't sell or share your
@@ -35,16 +35,17 @@ You can use the app without an account. If you sign in with Google:
 ## Leaderboards (signed-in users)
 
 - **Public board:** shows your first name and last initial (for example "Alex M."), your Google
-  picture, and this week's distance, number of walks and walking time, to everyone signed in to
-  WalkTracker. It never shows your routes or where you walked. You can turn it off in the app,
-  which removes this week's row.
-- **Friends boards:** if you join one, your full name and this week's distance are shown to the
-  people who joined with the same code.
+  picture, and your distance, number of walks and walking time for today, this week, this month
+  and all time, to everyone signed in to WalkTracker. It never shows your routes or where you
+  walked. You can turn it off in the app, which takes your current rows off the public board.
+- **Friends boards:** if you join one, your full name and your distance for today, this week,
+  this month and all time are shown to the people who joined with the same code.
 - Leaderboard data is stored on Cloudflare (Workers and D1), together with your Google account's
   ID so that only you can change your rows. To prove it's you, the app sends the server the sign-in
   token Google gave it, and the server checks it with Google. Cloudflare's
-  [privacy policy](https://www.cloudflare.com/privacypolicy/) applies to that. Rows of past weeks
-  are deleted automatically about two weeks later.
+  [privacy policy](https://www.cloudflare.com/privacypolicy/) applies to that. Rows of past days,
+  weeks and months are deleted automatically once the next one is over. Your all-time totals are
+  kept until you use Delete my data.
 - Before 29 November 2026 the leaderboards were stored in Google Firebase (Cloud Firestore and
   Firebase Authentication). That data is no longer used and will be deleted.
 
