@@ -1,3 +1,13 @@
+## v2.97 (2026-12-12)
+
+- On Android 16 phones the walk shows as a Live Update in the status bar pill, with speed, steps and a bar towards today's goal
+- Reopening a walk puts the map back where it was, without the "Map unavailable" flash
+- A live card at the top of every page shows the walk in progress and opens it, and Back no longer brings back a finished walk
+- A speaker button on the walk screen turns the spoken kilometre updates on or off, even mid-walk
+- Signing in shows a spinner until it has really finished, instead of looking done while your walks are still backing up
+- Pages no longer flicker or replay their animations when you come back, the stat tiles stop jumping, and History scrolls smoothly
+- The 3D route is smoother: each stretch and lap is one rounded tube with gentle bends instead of jagged pieces
+
 ## v2.90 (2026-12-12)
 
 - The app now asks you to turn on location when it opens, and a walk won't start until location is on
