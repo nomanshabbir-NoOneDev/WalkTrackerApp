@@ -1,3 +1,10 @@
+## v2.90 (2026-12-12)
+
+- The app now asks you to turn on location when it opens, and a walk won't start until location is on
+- Workout modes can now go on as long as you like (More rounds, or Keep repeating), or be ended early, and the walk page shades the fast and easy stretches on the speed chart
+- New Japanese walking mode: pick it under GO! and the app talks and buzzes you through 3 minutes easy, 3 minutes fast, five times
+- Calories now count fast and slow stretches of a walk at their own rate, running speeds burn what they should, and climbing adds to the total
+
 ## v2.79 (2026-11-30)
 
 - The leaderboard now has a Today / This week / This month / All time picker for both Everyone and Friends, and pulling down always fetches the latest board
